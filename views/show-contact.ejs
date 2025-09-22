@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="card shadow-lg p-5 " style="max-width: 700px; margin: auto;">
+            <div class="card-headeer bg-primary text-white">
+                <h4 class="mb-0" >Contact Details</h4>
+            </div>
+            <div class="card-body"><strong>first Name:</strong><%=contact.First_name%></div>
+            <div class="card-body"><strong>last Name:</strong><%=contact.Last_name%></div>
+            <div class="card-body"><strong>Email:</strong><%=contact.email%></div>
+            <div class="card-body"><strong>Mobile No:</strong><%=contact.mobile%></div>
+            <div class="card-body"><strong>Description:</strong><%=contact.about%></div>
+           <div class="d-flex gap-2 mb-3"> <a class="btn btn-primary " href="/">Back To Home</a></div>
+        </div>
+    </div>
+</body>
+</html>
